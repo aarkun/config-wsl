@@ -1,5 +1,9 @@
 name: Test WSL configuration
-on: [push]
+on:
+  push:
+    paths:
+      - '.github/workflows/test.yaml'
+      - 'bin/**.sh'
 jobs:
   test_in_linux:
     name: Test in native Linux
